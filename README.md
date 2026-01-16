@@ -2,6 +2,7 @@
 To know the current price and previous Price of any product
 
 **Project Overview**
+-------------------------------------------
 The Price Management System is a web-based application built using **PHP and MySQL** that allows users to manage products and track their prices over time. Users can add new products, record prices, view a list of products with their latest prices, and generate graphs showing price trends. The system also includes user authentication to ensure secure access. It provides a clean and intuitive interface for managing and visualizing price-related data efficiently.
 
 
