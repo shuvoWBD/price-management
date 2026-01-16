@@ -7,6 +7,7 @@ The Price Management System is a web-based application built using **PHP and MyS
 
 
 **Key Features**
+-------------------------------------------------
 
 * User authentication (login system) for secure access.
 * Add new products with name and description.
@@ -18,6 +19,7 @@ The Price Management System is a web-based application built using **PHP and MyS
   
 
 **Technical Architecture**
+-----------------------------------------------------------------------------
 
 **Frontend**
 
